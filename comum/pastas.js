@@ -15,7 +15,7 @@ const PASTAS = [
   { pasta: "Outros áudios", nome: "Outros áudios" },
 
 
-  { pasta: "pasta-5", nome: "Pasta 5" },
+  { pasta: "Pdf", nome: "Pdf" },
   { pasta: "pasta-6", nome: "Pasta 6" },
   { pasta: "pasta-7", nome: "Pasta 7" },
   { pasta: "pasta-8", nome: "Pasta 8" },
@@ -23,6 +23,9 @@ const PASTAS = [
 
 
 
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
   { pasta: "NOME⚫", nome: "NOME⚫" },
   { pasta: "NOME⚫", nome: "NOME⚫" },
   { pasta: "NOME⚫", nome: "NOME⚫" },
