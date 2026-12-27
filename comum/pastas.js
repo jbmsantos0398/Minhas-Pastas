@@ -49,9 +49,8 @@ const PASTAS = [
   { pasta: "Revoltante", nome: "Revoltante" },
   { pasta: "Casos criminais", nome: "Casos criminais" },
   { pasta: "Playlists com vídeos", nome: "Playlists com vídeos" },
-  { pasta: "NOME⚫", nome: "NOME⚫" },
   { pasta: "Vídeos adultos", nome: "Vídeos adultos" },
-  { pasta: "Outros vídeos", nome: "NOME⚫" },
+  { pasta: "Outros vídeos", nome: "Outros vídeos" },
 
 
   { pasta: "Meus sites", nome: "Meus sites" },
@@ -73,16 +72,30 @@ const PASTAS = [
 
 
   { pasta: "Pasta - 001", nome: "Pasta - 001" },
-  { pasta: "Pasta - 002", nome: "NOME⚫" },
-  { pasta: "Pasta - 003", nome: "NOME⚫" },
-  { pasta: "Pasta - 004", nome: "NOME⚫" },
-  { pasta: "Pasta - 005", nome: "NOME⚫" },
+  { pasta: "Pasta - 002", nome: "Pasta - 002" },
+  { pasta: "Pasta - 003", nome: "Pasta - 003" },
+  { pasta: "Pasta - 004", nome: "Pasta - 004" },
+  { pasta: "Pasta - 005", nome: "Pasta - 005" },
 
 
 
 
   { pasta: "Sobre o site", nome: "Sobre o site" },
   { pasta: "Sobre mim", nome: "Sobre mim" },
+
+
+
+
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+
+
+
+
+
+
+
+
+
 
 
 
