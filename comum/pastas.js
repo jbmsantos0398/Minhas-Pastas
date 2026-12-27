@@ -55,11 +55,11 @@ const PASTAS = [
 
 
   { pasta: "Meus sites", nome: "Meus sites" },
-  { pasta: "Sites internos", nome: "NOME⚫" },
+  { pasta: "Sites internos", nome: "Sites internos" },
   { pasta: "Sites", nome: "NOME⚫" },
   { pasta: "Sites adultos", nome: "NOME⚫" },
   { pasta: "Html", nome: "Html" },
-  { pasta: "Downloads", nome: "NOME⚫" },
+  { pasta: "Downloads", nome: "Downloads" },
   { pasta: "Telegram", nome: "NOME⚫" },
   { pasta: "Aplicativos App", nome: "NOME⚫" },
   { pasta: "Programas Pc", nome: "NOME⚫" },
