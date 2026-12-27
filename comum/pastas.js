@@ -27,17 +27,17 @@ const PASTAS = [
   { pasta: "Outros doc.", nome: "Outros doc." },
 
 
-  { pasta: "Qr code", nome: "NOME⚫" },
-  { pasta: "Logotipo", nome: "NOME⚫" },
-  { pasta: "Fotos adultas", nome: "NOME⚫" },
-  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "Qr code", nome: "Qr code" },
+  { pasta: "Logotipo", nome: "Logotipo" },
+  { pasta: "Fotos adultas", nome: "Fotos adultas" },
+  { pasta: "Álbum", nome: "Álbum" },
   { pasta: "Doc. em imagens", nome: "Doc. em imagens" },
   { pasta: "NOME⚫", nome: "NOME⚫" },
-  { pasta: "Outras imagens", nome: "NOME⚫" },
+  { pasta: "Outras imagens", nome: "Outras imagens" },
 
 
-  { pasta: "Vídeos", nome: "NOME⚫" },
-  { pasta: "Filmes", nome: "NOME⚫" },
+  { pasta: "Vídeos", nome: "Vídeos" },
+  { pasta: "Filmes", nome: "Filmes" },
   { pasta: "Receitas", nome: "NOME⚫" },
   { pasta: "Dicas", nome: "NOME⚫" },
   { pasta: "Desenhos animados", nome: "NOME⚫" },
@@ -74,10 +74,10 @@ const PASTAS = [
 
 
   { pasta: "Pasta - 001", nome: "Pasta - 001" },
-  { pasta: "NOME⚫", nome: "NOME⚫" },
-  { pasta: "NOME⚫", nome: "NOME⚫" },
-  { pasta: "NOME⚫", nome: "NOME⚫" },
-  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "Pasta - 002", nome: "NOME⚫" },
+  { pasta: "Pasta - 003", nome: "NOME⚫" },
+  { pasta: "Pasta - 004", nome: "NOME⚫" },
+  { pasta: "Pasta - 005", nome: "NOME⚫" },
 
 
 
