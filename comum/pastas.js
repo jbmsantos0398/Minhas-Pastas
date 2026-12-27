@@ -16,11 +16,39 @@ const PASTAS = [
 
 
   { pasta: "Pdf", nome: "Pdf" },
-  { pasta: "pasta-6", nome: "Pasta 6" },
-  { pasta: "pasta-7", nome: "Pasta 7" },
-  { pasta: "pasta-8", nome: "Pasta 8" },
-  { pasta: "pasta-9", nome: "Pasta 9" },
+  { pasta: "Livros e-book's", nome: "Livros e-book's" },
+  { pasta: "Doc. google", nome: "Pasta 7" },
+  { pasta: "Html", nome: "Html" },
+  { pasta: "Txt", nome: "Txt" },
+  { pasta: "Word", nome: "NOME⚫" },
+  { pasta: "Doc. em imagens", nome: "Doc. em imagens" },
+  { pasta: "Outros doc.", nome: "Outros doc." },
 
+
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "Doc. em imagens", nome: "Doc. em imagens" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+
+
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+
+
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "Html", nome: "Html" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
 
 
   { pasta: "NOME⚫", nome: "NOME⚫" },
