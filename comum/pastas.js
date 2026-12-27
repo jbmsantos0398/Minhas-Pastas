@@ -11,14 +11,23 @@ const PASTAS = [
   { pasta: "Mp3", nome: "Mp3" },
   { pasta: "Coletâneas", nome: "Coletâneas" },
   { pasta: "Pasta com músicas drive", nome: "Pasta com músicas drive" },
-  { pasta: "pasta-3", nome: "Pasta 3" },
-  { pasta: "pasta-4", nome: "Pasta 4" },
+  { pasta: "Playlists com músicas", nome: "Playlists com músicas" },
+  { pasta: "Outros áudios", nome: "Outros áudios" },
+
+
   { pasta: "pasta-5", nome: "Pasta 5" },
   { pasta: "pasta-6", nome: "Pasta 6" },
   { pasta: "pasta-7", nome: "Pasta 7" },
   { pasta: "pasta-8", nome: "Pasta 8" },
   { pasta: "pasta-9", nome: "Pasta 9" },
-  { pasta: "pasta-10", nome: "Pasta 10" },
+
+
+
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+  { pasta: "NOME⚫", nome: "NOME⚫" },
+
+
 
 
   { pasta: "Sobre o site", nome: "Sobre o site" },
