@@ -32,13 +32,12 @@ const PASTAS = [
   { pasta: "Fotos adultas", nome: "Fotos adultas" },
   { pasta: "Álbum", nome: "Álbum" },
   { pasta: "Doc. em imagens", nome: "Doc. em imagens" },
-  { pasta: "NOME⚫", nome: "NOME⚫" },
   { pasta: "Outras imagens", nome: "Outras imagens" },
 
 
   { pasta: "Vídeos", nome: "Vídeos" },
   { pasta: "Filmes", nome: "Filmes" },
-  { pasta: "Receitas", nome: "NOME⚫" },
+  { pasta: "Receitas", nome: "Receitas" },
   { pasta: "Dicas", nome: "NOME⚫" },
   { pasta: "Desenhos animados", nome: "NOME⚫" },
   { pasta: "Comédias", nome: "NOME⚫" },
