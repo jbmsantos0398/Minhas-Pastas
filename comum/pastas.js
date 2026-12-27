@@ -7,7 +7,7 @@ const PASTAS = [
   
 
 
-  { pasta: "pasta-1", nome: "Pasta 1" },
+  { pasta: "Coletâneas", nome: "Coletâneas" },
   { pasta: "pasta-2", nome: "Pasta 2" },
   { pasta: "pasta-3", nome: "Pasta 3" },
   { pasta: "pasta-4", nome: "Pasta 4" },
