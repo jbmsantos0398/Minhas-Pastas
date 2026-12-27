@@ -7,8 +7,10 @@ const PASTAS = [
   
 
 
+  { pasta: "Rádias", nome: "Rádias" },
+  { pasta: "Mp3", nome: "Mp3" },
   { pasta: "Coletâneas", nome: "Coletâneas" },
-  { pasta: "pasta-2", nome: "Pasta 2" },
+  { pasta: "Pasta com músicas drive", nome: "Pasta com músicas drive" },
   { pasta: "pasta-3", nome: "Pasta 3" },
   { pasta: "pasta-4", nome: "Pasta 4" },
   { pasta: "pasta-5", nome: "Pasta 5" },
